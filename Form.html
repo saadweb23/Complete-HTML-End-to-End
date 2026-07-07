@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML FORM</title>
+    <link rel="stylesheet" href="form.css"/>
+</head>
+<body>
+    <!-- Html Form -->
+
+    <form action="">
+
+        <h1>Contact Form</h1>
+
+    <label for="name">Name:</label>
+    <input type="text" placeholder="Enter your name Here..." required name="username" id="name">
+    <label for="email">Email:</label>
+    <input type="email" placeholder="Enter your Email Here..." required name="useremail" id="email">
+    <label for="password">Password:</label>
+    <input type="password" placeholder="Enter your Password Here..." required name="username" id="password">
+    <label for="country">Select Country</label>
+    <select name="usercountry" id="country">
+        <option value="">USA</option>
+        <option value="">CHINA</option>
+        <option value="">INDIA</option>
+        <option value="">PAKISTAN</option>
+        <option value="">DUBAI</option>
+    </select>
+    <label for="dob">DOB:</label>
+    <input type="date"  required name="userdob" id="dob">
+    <label for="month">Month:</label>
+    <input type="month"  required name="usermonth" id="month">
+    <label for="male">Gender:</label>
+    <div class="radio">
+    <span>Male</span>
+    <input type="radio" x required name="usergender" id="male">
+    <span>Female</span>
+    <input type="radio"  required name="usergender" id="Female">
+    </div>
+    <label for="male">Education:</label>
+    <div class="check">
+    <span>Graduate</span>
+    <input type="checkbox" x required name="usereducation" id="graduate">
+    <span>M.Phill</span>
+    <input type="checkbox"  required name="usereducation" id="M.phill">
+    <span>PHD</span>
+    <input type="checkbox"  required name="usereducation" id="phd">
+    </div>
+    <label for="message">Message</label>
+    <textarea name="usermessage" id="message" rows="16" ></textarea>
+    
+   
+    <button type="submit">Send Message</button>
+    
+    </form>
+</body>
+</html>

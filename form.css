@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+form{
+    width: 50vw;
+    box-shadow: 10px 10px 10px rgba(0,0,0,0.5);
+    border-radius: 20px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+}
+
+form label{
+    margin-bottom: 8px;
+    display: block;
+    font-size: 18px;
+    font-weight:600;
+    margin-top: 8px;
+}
+
+form input{
+    width: 100%;
+    padding: 15px 10px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    outline: none;
+    border-radius: 15px;
+}
+
+form select{
+    width: 100%;
+    padding: 10px;
+}
+
+.check , .radio{
+    display: flex;
+    text-align: center;
+    width: 20%;
+}
+
+.check{
+    gap: 20px;
+}
+
+form textarea{
+    width: 100%;
+    resize: vertical;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    padding: 10px;
+}
+form button{
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding: 25px;
+    outline: none;
+    border: none;
+    border-radius: 15px;
+}
